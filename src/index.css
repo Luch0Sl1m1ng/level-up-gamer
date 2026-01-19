@@ -1,0 +1,56 @@
+
+body {
+  background-color: #000000 !important; 
+  color: #ffffff !important;
+  min-height: 100vh;
+}
+
+.card {
+  background-color: #121212 !important;
+  border: 1px solid #333 !important;
+  color: #fff !important;
+}
+
+.card:hover {
+  border-color: #1E90FF !important;
+  box-shadow: 0 0 15px rgba(30, 144, 255, 0.3);
+}
+
+
+.card-title, .card-text {
+  color: #fff !important;
+}
+
+
+.list-group-item {
+  background-color: #121212 !important;
+  color: #fff !important;
+  border-color: #333 !important;
+}
+
+
+footer {
+  background-color: #000000 !important;
+  border-top: 2px solid #1E90FF;
+}
+
+h1, h2, h3, h4, h5 {
+  color: #1E90FF !important; 
+  font-family: 'Orbitron', sans-serif;
+  text-transform: uppercase;
+}
+
+body {
+  background-color: #000000 !important;
+  color: #ffffff !important;
+}
+
+
+.accordion-item, .accordion-button {
+  background-color: #1a1a1a !important;
+  color: white !important;
+  border-color: #333 !important;
+}
+.accordion-button::after {
+  filter: invert(1);
+}
