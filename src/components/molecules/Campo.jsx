@@ -10,7 +10,6 @@ const Campo = ({ label, type, name, value, onChange, error }) => {
         value={value} 
         onChange={onChange} 
       />
-      {/* Si hay error, mostramos un texto rojo pequeño */}
       {error && <small className="text-danger">{error}</small>}
     </div>
   );

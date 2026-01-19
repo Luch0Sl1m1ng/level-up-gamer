@@ -2,11 +2,10 @@ import { Link } from 'react-router-dom';
 
 const Navbar = () => {
   return (
-    // CAMBIO CLAVE: Quitamos 'bg-body-tertiary' y pusimos 'bg-black navbar-dark'
+
     <nav className="navbar navbar-expand-lg navbar-dark bg-black border-bottom border-primary sticky-top">
       <div className="container">
         <Link className="navbar-brand d-flex align-items-center" to="/">
-           {/* Aquí iría el logo si lo tuvieras, por ahora texto gamer */}
            <span className="fs-3 fw-bold text-white" style={{ fontFamily: 'Orbitron' }}>
              LEVEL-UP <span className="text-primary">GAMER</span>
            </span>

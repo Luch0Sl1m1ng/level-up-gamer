@@ -7,7 +7,6 @@ const Carrito = () => {
   const [carrito, setCarrito] = useState([]);
   const [total, setTotal] = useState(0);
 
-  // Cargar carrito
   useEffect(() => {
     try {
       const datos = JSON.parse(localStorage.getItem('carrito')) || [];
@@ -40,7 +39,6 @@ const Carrito = () => {
     <>
       <Navbar />
 
-      {/* CONTENEDOR OSCURO */}
       <div className="container mt-5 mb-5" style={{ minHeight: '60vh' }}>
         
         <h2 className="mb-4 text-center text-primary text-uppercase" style={{ fontFamily: 'Orbitron' }}>
@@ -48,7 +46,7 @@ const Carrito = () => {
         </h2>
 
         {carrito.length === 0 ? (
-          // ESTADO VACÍO (OSCURO)
+
           <div className="text-center py-5 border border-secondary rounded bg-dark">
             <h1 className="display-1">🕸️</h1>
             <h3 className="text-white mt-3">Tu carrito está vacío</h3>
@@ -58,12 +56,12 @@ const Carrito = () => {
             </Link>
           </div>
         ) : (
-          // ESTADO CON PRODUCTOS
+
           <div className="row">
             <div className="col-lg-8">
               <div className="card bg-dark border-secondary mb-3">
                 <div className="table-responsive">
-                  {/* TABLA OSCURA BOOTSTRAP */}
+
                   <table className="table table-dark table-hover mb-0 align-middle text-center">
                     <thead>
                       <tr className="text-primary">
@@ -116,7 +114,7 @@ const Carrito = () => {
               </button>
             </div>
 
-            {/* TOTALES (TARJETA NEÓN) */}
+
             <div className="col-lg-4 mt-4 mt-lg-0">
               <div className="card bg-black border-primary text-white shadow-lg">
                 <div className="card-header bg-transparent border-primary text-center">

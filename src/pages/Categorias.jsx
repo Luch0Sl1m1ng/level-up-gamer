@@ -3,7 +3,7 @@ import Footer from '../components/organisms/Footer';
 import CardProducto from '../components/molecules/CardProducto';
 
 const Categorias = () => {
-  // Datos simulados (luego pueden venir de una base de datos)
+
   const productos = [
     { id: 1, titulo: "PS5 Consola", precioNormal: "600.000", precioOferta: "549.990", img: "https://via.placeholder.com/300?text=PS5" },
     { id: 2, titulo: "Xbox Series X", precioNormal: "550.000", precioOferta: "499.990", img: "https://via.placeholder.com/300?text=Xbox" },
@@ -15,12 +15,12 @@ const Categorias = () => {
 
   return (
     <>
-      <Navbar /> {/* Se asegura de mostrar el Navbar */}
+      <Navbar /> 
 
       <div className="container mt-5">
         <div className="row">
           
-          {/* BARRA LATERAL (Filtros) - Copiado del HTML del profe */}
+
           <div className="col-md-3 mb-4">
             <div className="card p-3">
               <h4 className="mb-3">Filtrar por</h4>
@@ -52,11 +52,11 @@ const Categorias = () => {
             </div>
           </div>
 
-          {/* GRILLA DE PRODUCTOS */}
+
           <div className="col-md-9">
             <h2 className="mb-4" style={{ fontFamily: 'Orbitron' }}>Nuestros Productos</h2>
             <div className="row">
-              {/* Aquí usamos .map para repetir la molécula muchas veces */}
+
               {productos.map((prod) => (
                 <CardProducto 
                   key={prod.id}
@@ -73,7 +73,7 @@ const Categorias = () => {
         </div>
       </div>
 
-      <Footer /> {/* Se asegura de mostrar el Footer */}
+      <Footer />
     </>
   );
 };

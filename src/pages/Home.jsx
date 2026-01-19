@@ -1,4 +1,4 @@
-import Navbar from '../components/organisms/Navbar'; // Ajusta la ruta si es necesario
+import Navbar from '../components/organisms/Navbar';
 import Footer from '../components/organisms/Footer';
 import { Link } from 'react-router-dom';
 
@@ -7,7 +7,7 @@ const Home = () => {
     <>
       <Navbar />
       
-      {/* SECCIÓN HERO (BANNER PRINCIPAL) */}
+
       <div className="container-fluid p-0">
         <div 
           className="d-flex flex-column justify-content-center align-items-center text-center text-white" 
@@ -35,7 +35,7 @@ const Home = () => {
         </div>
       </div>
 
-      {/* SECCIÓN DE BENEFICIOS (ICONOS) */}
+
       <div className="container py-5">
         <div className="row text-center text-white">
           <div className="col-md-4 mb-4">

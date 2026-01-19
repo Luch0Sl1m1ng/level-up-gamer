@@ -3,16 +3,14 @@ import React from 'react';
 const CardProducto = ({ id, imagen, titulo, precioNormal, precioOferta }) => {
   
   const agregarAlCarrito = () => {
-    // 1. Obtener carrito actual
+
     let carrito = [];
     try {
       carrito = JSON.parse(localStorage.getItem('carrito')) || [];
     } catch (e) {
-      carrito = []; // Si falla, empezamos de cero
+      carrito = [];
     }
 
-    // 2. Limpieza de precio (Para evitar errores de cálculo)
-    // Convertimos "$ 549.990" a el número 549990
     let precioNumerico = 0;
     if (typeof precioOferta === 'string') {
         precioNumerico = parseInt(precioOferta.replace(/\./g, '').replace('$', '').trim());
@@ -20,7 +18,6 @@ const CardProducto = ({ id, imagen, titulo, precioNormal, precioOferta }) => {
         precioNumerico = precioOferta;
     }
 
-    // 3. Buscar si existe
     const existente = carrito.find(item => item.id === id);
 
     if (existente) {
@@ -29,23 +26,20 @@ const CardProducto = ({ id, imagen, titulo, precioNormal, precioOferta }) => {
       carrito.push({
         id: id,
         titulo: titulo,
-        precio: precioNumerico, // Guardamos el número limpio
+        precio: precioNumerico, 
         imagen: imagen,
         cantidad: 1
       });
     }
 
-    // 4. Guardar
     localStorage.setItem('carrito', JSON.stringify(carrito));
     
-    // 5. Aviso visual
     alert(`✅ ${titulo} agregado correctamente.`);
   };
 
   return (
     <div className="col-12 col-md-6 col-lg-4 mb-4">
       <div className="card h-100 bg-dark text-white border-secondary shadow-sm">
-        {/* Imagen centrada y contenida */}
         <div className="bg-white rounded-top d-flex align-items-center justify-content-center" style={{ height: '220px', padding: '10px' }}>
              <img src={imagen} alt={titulo} style={{ maxHeight: '100%', maxWidth: '100%', objectFit: 'contain' }} />
         </div>
